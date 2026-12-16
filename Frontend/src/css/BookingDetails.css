@@ -1,0 +1,119 @@
+
+.details-container {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 24px;
+  color: #292929;
+}
+
+.details-header {
+  font-size: 27px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #252525;
+}
+
+.details-location {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.details-information-container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background-color: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 20px 0 30px;
+}
+
+.details-information {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.details-information h5 {
+  font-size: 18px;
+  font-weight: 650;
+  margin: 0;
+}
+
+.booking-stay-information {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #777;
+  font-size: 14px;
+}
+
+.stay-icon {
+  font-size: 20px;
+  color: #e76f51;
+}
+
+.details-total-price {
+  background-color: #fff2ed;
+  color: #292929;
+  padding: 18px 25px;
+  border-radius: 12px;
+  border: 1px solid #f5d5c9;
+  min-width: 170px;
+}
+
+.price-header {
+  margin: 0 0 5px;
+  font-size: 14px;
+  color: #777;
+}
+
+.price-in-number {
+  font-size: 25px;
+  font-weight: 700;
+  color: #e76f51;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .details-container {
+    margin: 22px auto;
+    padding: 0 15px;
+  }
+
+  .details-header {
+    font-size: 22px;
+  }
+
+  .details-information-container {
+    padding: 18px;
+  }
+
+  .details-information {
+    width: 100%;
+  }
+
+  .booking-stay-information {
+    gap: 10px;
+  }
+
+  .details-total-price {
+    width: 100%;
+  }
+}

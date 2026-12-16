@@ -1,0 +1,224 @@
+
+/* =========================
+   USER PROFILE
+========================= */
+
+.profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 55px;
+  max-width: 950px;
+  width: 90%;
+  margin: 45px auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
+}
+
+.avatars {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 220px;
+}
+
+.avatar-profile {
+  width: 175px;
+  height: 175px;
+  margin: 0 auto 15px;
+  border: 4px solid #e76f51;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #fff2ed;
+}
+
+.avatar-profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0;
+}
+
+.avatars h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #292929;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.userinfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.userinfo h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #999;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin: 15px 0 4px;
+}
+
+.userinfo p {
+  font-size: 16px;
+  color: #292929;
+  margin: 0;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* Profile action buttons */
+
+.profile .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.profile .buttons .btn {
+  width: auto;
+  min-width: 145px;
+  margin: 0 !important;
+  padding: 11px 18px;
+  background: #e76f51;
+  border: 1px solid #e76f51;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: none;
+  transition: all 0.2s ease;
+}
+
+.profile .buttons .btn:hover {
+  background: #d85f43;
+  border-color: #d85f43;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   EDIT PROFILE
+========================= */
+
+.updateprofile {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
+}
+
+.updateprofile h1 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #292929;
+}
+
+.updateprofile .form-group {
+  margin-bottom: 20px;
+}
+
+.updateprofile .form-control {
+  border-radius: 9px;
+  padding: 11px;
+}
+
+.updateprofile .form-control:focus {
+  border-color: #e76f51;
+  box-shadow: 0 0 0 3px rgba(231, 111, 81, 0.12);
+}
+
+.updateprofile .avatar {
+  width: 90px;
+  height: 90px;
+  margin-right: 18px;
+}
+
+.updateprofile .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.updateprofile .update-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 25px 0 0;
+  background: #e76f51;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.updateprofile .update-btn:hover {
+  background: #d85f43;
+}
+
+.updateprofile .update-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+  .profile {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 92%;
+    padding: 25px 18px;
+    margin: 25px auto;
+  }
+
+  .userinfo {
+    width: 100%;
+  }
+
+  .profile .buttons {
+    flex-direction: column;
+  }
+
+  .profile .buttons .btn {
+    width: 100%;
+  }
+
+  .updateprofile {
+    width: 92%;
+    padding: 22px;
+    margin: 20px auto;
+  }
+
+  .updateprofile .update-btn {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile {
+    max-width: 95%;
+    overflow: hidden;
+  }
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
